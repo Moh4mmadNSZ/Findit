@@ -62,6 +62,9 @@ class _FindItAppState extends State<FindItApp> {
       locale: _locale,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
+      // Hide the red diagonal "DEBUG" banner: this is a finished student app,
+      // not a development scaffold. Debugging itself stays fully enabled.
+      debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
       darkTheme: AppTheme.dark(),
       themeMode: _themeMode,
