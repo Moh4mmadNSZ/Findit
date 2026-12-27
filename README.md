@@ -26,7 +26,17 @@
 
 ## اسکرین‌شات‌ها
 
-_گالری اسکرین‌شات در انتظار است؛ ضبط‌های واقعی وقتی در دسترس باشند، در همین بخش اضافه خواهند شد._
+### صفحهٔ خانه — انگلیسی (LTR، تم روشن)
+
+![Home screen in English (LTR, light theme)](docs/screenshots/home-en-light.png)
+
+### صفحهٔ خانه — فارسی (RTL، تم تاریک)
+
+![Home screen in Persian (RTL, dark theme)](docs/screenshots/home-fa-dark.png)
+
+### فرم گزارش جدید — فارسی (RTL)
+
+![New report form in Persian (RTL)](docs/screenshots/new-report-fa.png)
 
 ## پشتهٔ فناوری
 
@@ -74,6 +84,7 @@ lib/
 - `lib/` — سورس اپلیکیشن (نگاه کنید به درخت بالا)
 - `test/` — تست‌های واحد (مدل، اعتبارسنجی)، تست‌های دیتابیس (CRUD، مهاجرت)، تست‌های ویجت (اعتبارسنجی فرم، جست‌وجو/فیلتر صفحهٔ خانه)
 - `assets/fonts/` — فونت Vazirmatn بسته‌بندی‌شده (SIL OFL 1.1، مجوز همراه است)
+- `docs/screenshots/` — اسکرین‌شات‌های بخش بالا
 - `l10n.yaml` — پیکربندی تولید بومی‌سازی
 
 ## پیش‌نیازها
