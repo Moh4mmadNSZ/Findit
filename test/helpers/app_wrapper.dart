@@ -4,9 +4,16 @@ import 'package:material_ui/material_ui.dart';
 
 /// Wraps a widget with the app's localization setup (English) so widget
 /// tests render real localized strings.
+///
+/// Mirrors the delegate wiring of FindItApp: AppLocalizations.delegate plus
+/// material_ui's global delegates (see lib/src/app.dart for why the generated
+/// list is not used directly).
 Widget wrapWithApp(Widget child) {
   return MaterialApp(
-    localizationsDelegates: AppLocalizations.localizationsDelegates,
+    localizationsDelegates: <LocalizationsDelegate<dynamic>>[
+      AppLocalizations.delegate,
+      ...GlobalMaterialLocalizations.delegates,
+    ],
     supportedLocales: AppLocalizations.supportedLocales,
     locale: const Locale('en'),
     home: child,
